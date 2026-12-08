@@ -35,6 +35,7 @@ load_data()
 
 faves, faves_dict, geojson_data = load_data()
 
+st.set_page_config(layout="wide")
 st.title("Favorite Holiday Song by State (U.S. 2026)")
 st.text("It's TIIIIIiiiiime")
 
