@@ -88,7 +88,7 @@ for feature in geojson_data["features"]:
         center_lon,
         center_lat,
         song,
-        fontsize=6,
+        fontsize=10,
         ha="center",
         va="center",
         wrap=True
