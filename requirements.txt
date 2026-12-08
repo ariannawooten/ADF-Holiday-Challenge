@@ -1,7 +1,6 @@
-import pandas as pd
-import json
-import matplotlib.pyplot as plt
-from matplotlib.patches import Polygon
-from matplotlib.collections import PatchCollection
-from shapely.geometry import shape
-import streamlit as st
+pandas
+json
+matplotlib
+pyplot
+shapely.geometry
+streamlit
