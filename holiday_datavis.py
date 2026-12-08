@@ -61,7 +61,8 @@ def load_data():
 faves, faves_dict, geojson_data = load_data()
 
 st.title("Favorite Holiday Song by State (U.S. 2026)")
-st.text("It's TIIIIIiiiiime")
+st.text("Happy holidays, ADF crew! \n\n" \
+        "Click on this interactive map to hear each state's favorite holiday song of 2026. This map uses data from Google Trends, compiled by FinanceBuzz (https://financebuzz.com/popular-christmas-songs-each-state). My understanding is that FinanceBuzz recorded the most googled and/or youtubed holiday song in each state for 2026. It's not a perfect metric of the states' most popular holiday songs, but it makes a decent guess and a fun mini-project for the holidays. :) \n\n Best,\nArianna")
 
 # Create the Matplotlib map
 fig, ax = plt.subplots(figsize=(30, 30), dpi=100)
