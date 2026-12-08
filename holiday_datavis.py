@@ -11,6 +11,8 @@ import streamlit.components.v1 as components
 import base64
 import io
 import html
+import matplotlib.image as mpimg
+
 
 st.set_page_config(layout="wide")
 
@@ -19,6 +21,8 @@ st.set_page_config(layout="wide")
 
 def load_data():
     # load health (cha) data
+    img = mpimg.imread('wreath.png')
+
     faves = pd.read_csv('fave_song_by_state.csv')
 
     faves = faves.rename(columns={'State': 'name'})
@@ -55,12 +59,15 @@ def load_data():
     with open("us-states.geojson", "r") as f:
         geojson_data = json.load(f)
 
-    return faves, faves_dict, geojson_data
+    return faves, faves_dict, geojson_data, img
 
 
-faves, faves_dict, geojson_data = load_data()
+faves, faves_dict, geojson_data, img = load_data()
 
 st.title("Favorite Holiday Song by State (U.S. 2026)")
+
+st.image(img)
+
 st.text("Happy holidays, ADF crew! \n\n" \
         "Click on this interactive map to hear each state's favorite holiday song of 2026. This map uses data from Google Trends, compiled by FinanceBuzz (https://financebuzz.com/popular-christmas-songs-each-state). My understanding is that FinanceBuzz recorded the most googled and/or youtubed holiday song in each state for 2026. It's not a perfect metric of the states' most popular holiday songs, but it makes a decent guess and a fun mini-project for the holidays. :) \n\n Best,\nArianna")
 
