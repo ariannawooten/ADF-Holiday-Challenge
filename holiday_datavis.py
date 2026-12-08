@@ -35,6 +35,8 @@ load_data()
 
 faves, faves_dict, geojson_data = load_data()
 
+st.title("Favorite Holiday Song by State (U.S. 2026)")
+
 fig, ax = plt.subplots(figsize=(30,30), dpi=200)
 
 patches = []
