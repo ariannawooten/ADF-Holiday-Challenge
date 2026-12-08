@@ -1,4 +1,4 @@
-name: dap
+name: adf holiday challenge
 channels:
   - defaults
 dependencies:
@@ -24,4 +24,3 @@ dependencies:
   - lxml
   - pip:
       - vl-convert-python
-prefix: /Users/maggieshi/miniconda3/envs/dap
