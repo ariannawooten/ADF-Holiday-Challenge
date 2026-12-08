@@ -1,3 +1,5 @@
+from re import M
+
 import pandas as pd
 import json
 import matplotlib.pyplot as plt
@@ -14,6 +16,26 @@ def load_data():
     faves = pd.read_csv('fave_song_by_state.csv')
 
     faves = faves.rename(columns={'State': 'name'})
+    audio_dict = {'The Christmas Song (Merry Christmas To You)': 'audio/The Christmas song (merry Christmas).m4a', 
+              'Deck The Halls': 'audio/Deck the halls.m4a', 
+              'Jingle Bells': 'audio/Jingle bells.m4a', 
+              'Last Christmas': 'audio/Last Christmas.m4a',
+              'Santa Baby': 'audio/Santa Baby.m4a',
+              'Underneath The Tree': 'audio/Underneath the tree.m4a',
+              'Let It Snow! Let It Snow! Let It Snow!': 'audio/Let it snow.m4a',
+              'Feliz Navidad': 'audio/Feliz Navidad.m4a',
+              'White Christmas': 'audio/White Christmas.m4a',
+              'Run Rudolph Run': 'audio/Run Rudolph run.m4a',
+              "It's The Most Wonderful Time Of The Year": "audio/It's the most wonderful time of the year.m4a",
+              'All I Want For Christmas Is You':'audio/All I want for Christmas is you.m4a',
+              'Wonderful Christmastime': 'audio/Wonderful Christmas time.m4a',
+              'Jingle Bell Rock': 'audio/Jingle bell rock.m4a',
+              "Rockin' Around The Christmas Tree": 'audio/Rockin around the Christmas tree.m4a',
+              'Blue Christmas': 'audio/Blue Christmas.m4a',
+              'Christmas Time Is Here': 'audio/Christmas time is here.m4a'
+              }
+
+    faves['m4a'] = faves['Song (2026)'].map(audio_dict)
 
     # split up song names with a line break
     faves["Song (2026)"] = faves["Song (2026)"].apply(
@@ -115,7 +137,6 @@ ax.axis("off")
 plt.title("Favorite Holiday Song by State", fontsize=60)
 
 st.pyplot(fig)  # Makes the plot appear in streamlit
+plt.show()
 
 st.audio("audio/Blue Christmas.m4a", format="audio/wav", start_time=0, sample_rate=None, end_time=None, loop=False, autoplay=False, alt=None, width="stretch")
-
-plt.show() 
