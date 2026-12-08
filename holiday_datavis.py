@@ -1,5 +1,4 @@
 import pandas as pd
-
 import json
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon
@@ -7,7 +6,7 @@ from matplotlib.collections import PatchCollection
 from shapely.geometry import shape
 
 ###
-faves = pd.read_csv('/Users/ariannawooten/Downloads/favorite holiday by state.csv')
+faves = pd.read_csv('fave_song_by_state.csv')
 
 faves = faves.rename(columns={'State': 'name'})
 
