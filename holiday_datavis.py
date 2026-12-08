@@ -69,7 +69,7 @@ st.title("Favorite Holiday Song by State (U.S. 2026)")
 st.image(img)
 
 st.text("Happy holidays, ADF crew! \n\n" \
-        "Click on this interactive map to hear each state's favorite holiday song of 2026. This map uses data from Google Trends, compiled by FinanceBuzz (https://financebuzz.com/popular-christmas-songs-each-state). My understanding is that FinanceBuzz recorded the most googled and/or youtubed holiday song in each state for 2026. It's not a perfect metric of the states' most popular holiday songs, but it makes a decent guess and a fun mini-project for the holidays. :) \n\n Best,\nArianna")
+        "Click on the interactive map below to hear each state's favorite holiday song of 2026. This map uses data from Google Trends, compiled by FinanceBuzz (https://financebuzz.com/popular-christmas-songs-each-state). My understanding is that FinanceBuzz recorded the most googled and/or youtubed holiday song in each state for 2026. It's not a perfect metric of the states' most popular holiday songs, but it makes a decent guess and a fun mini-project for the holidays. :) \n\n Best,\nArianna")
 
 # Create the Matplotlib map
 fig, ax = plt.subplots(figsize=(30, 30), dpi=100)
