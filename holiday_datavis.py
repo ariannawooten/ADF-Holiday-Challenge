@@ -7,6 +7,8 @@ from matplotlib.patches import Polygon
 from matplotlib.collections import PatchCollection
 from shapely.geometry import shape
 import streamlit as st
+import streamlit.components.v1 as components
+import base64
 
 ###
 @st.cache_data 
@@ -138,5 +140,15 @@ plt.title("Favorite Holiday Song by State", fontsize=60)
 
 st.pyplot(fig)  # Makes the plot appear in streamlit
 plt.show()
+
+# adding the clickable audio
+
+fig.savefig( #make map into a a png
+    "map.png",
+    dpi=200,
+    bbox_inches="tight"
+)
+
+
 
 st.audio("audio/Blue Christmas.m4a", format="audio/wav", start_time=0, sample_rate=None, end_time=None, loop=False, autoplay=False, alt=None, width="stretch")
