@@ -2,5 +2,6 @@ pandas
 json
 matplotlib
 pyplot
+shapely
 shapely.geometry
 streamlit
