@@ -36,6 +36,7 @@ load_data()
 faves, faves_dict, geojson_data = load_data()
 
 st.title("Favorite Holiday Song by State (U.S. 2026)")
+st.text("It's TIIIIIiiiiime")
 
 fig, ax = plt.subplots(figsize=(30,30), dpi=200)
 
@@ -112,8 +113,7 @@ ax.axis("off")
 
 plt.title("Favorite Holiday Song by State", fontsize=60)
 
-plt.tight_layout()
+st.pyplot(fig)  # Pass the figure object directly
 
-
-plt.show()
+#plt.show()
 
