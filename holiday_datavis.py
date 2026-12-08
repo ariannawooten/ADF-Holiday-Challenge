@@ -116,4 +116,6 @@ plt.title("Favorite Holiday Song by State", fontsize=60)
 
 st.pyplot(fig)  # Makes the plot appear in streamlit
 
+st.audio("audio/Blue Christmas.m4a", format="audio/wav", start_time=0, sample_rate=None, end_time=None, loop=False, autoplay=False, alt=None, width="stretch")
+
 plt.show() 
