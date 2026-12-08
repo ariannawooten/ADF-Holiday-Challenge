@@ -76,23 +76,23 @@ for feature in geojson_data["features"]:
         key=lambda p: len(p[0])
     )
 
-# Calculate a representative point inside the state
-state_shape = shape(geometry)
-center = state_shape.representative_point()
+    # Calculate a representative point inside the state
+    state_shape = shape(geometry)
+    center = state_shape.representative_point()
 
-center_lon = center.x
-center_lat = center.y
+    center_lon = center.x
+    center_lat = center.y
 
-# Add song title to map
-ax.text(
-    center_lon,
-    center_lat,
-    song,
-    fontsize=6,
-    ha="center",
-    va="center",
-    wrap=True
-)
+    # Add song title to map
+    ax.text(
+        center_lon,
+        center_lat,
+        song,
+        fontsize=6,
+        ha="center",
+        va="center",
+        wrap=True
+    )
 
 # Draw state polygons
 collection = PatchCollection(
@@ -114,7 +114,6 @@ ax.axis("off")
 
 plt.title("Favorite Holiday Song by State", fontsize=60)
 
-st.pyplot(fig)  # Pass the figure object directly
+st.pyplot(fig)  # Makes the plot appear in streamlit
 
-#plt.show()
-
+plt.show() 
